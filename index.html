@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<title>Raul's Hard Rock & Heavy Metal Record Collection - Vinyl, CD & Bootlegs</title>
+<title>Raul's Hard Rock &amp; Heavy Metal Record Collection - Vinyl, CDs &amp; Bootlegs</title>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="author" content="Raul Mateos">
-<meta name="description" content="Raul's collection of hard rock and heavy metal vinyl records, CDs and bootlegs, featuring Rainbow, Iron Maiden, Deep Purple, Black Sabbath, Dio and more.">
+<meta name="description" content="Personal collection of hard rock and heavy metal records, including rare vinyl, CDs, bootlegs and test pressings by Rainbow, Iron Maiden, Deep Purple and Black Sabbath.">
 <meta name="google-site-verification" content="tU3jA8woxSv29jdKU3MgNXEZ9QVt9evtQRYhSrR3Fa0">
 <link rel="canonical" href="https://www.raulmateos.com/">
 <link rel="icon" href="favicon.ico">
@@ -16,14 +16,123 @@
 <script type="application/ld+json">
 {
 	"@context": "https://schema.org",
-	"@type": "CollectionPage",
-	"name": "Raul's Hard Rock & Heavy Metal Record Collection",
-	"description": "A collection of hard rock and heavy metal vinyl records, CDs and bootlegs.",
-	"url": "https://www.raulmateos.com/",
-	"mainEntity": {
-		"@type": "ItemList",
-		"name": "Raul's Record Collection"
-	}
+	"@graph": [
+		{
+			"@type": "WebSite",
+			"@id": "https://www.raulmateos.com/#website",
+			"url": "https://www.raulmateos.com/",
+			"name": "Raul's Hard Rock & Heavy Metal Record Collection",
+			"inLanguage": "en",
+			"publisher": {
+				"@id": "https://www.raulmateos.com/#person"
+			}
+		},
+		{
+			"@type": "Person",
+			"@id": "https://www.raulmateos.com/#person",
+			"name": "Raul Mateos",
+			"url": "https://www.raulmateos.com/",
+			"knowsAbout": [
+				"Hard Rock",
+				"Heavy Metal",
+				"Record Collecting",
+				"Vinyl Records",
+				"Rare Record Pressings",
+				"Music Bootlegs"
+			]
+		},
+		{
+			"@type": "CollectionPage",
+			"@id": "https://www.raulmateos.com/#collection",
+			"url": "https://www.raulmateos.com/",
+			"name": "Raul's Hard Rock & Heavy Metal Record Collection",
+			"description": "Extensive personal collection of hard rock and heavy metal records, featuring vinyl singles, EPs, LPs, CDs, DVDs, cassettes, box sets, promotional releases, test pressings, rare editions and bootlegs from around the world, with particular emphasis on Rainbow, Iron Maiden, Deep Purple and Black Sabbath.",
+			"inLanguage": "en",
+			"isPartOf": {
+				"@id": "https://www.raulmateos.com/#website"
+			},
+			"author": {
+				"@id": "https://www.raulmateos.com/#person"
+			},
+			"keywords": "hard rock record collection, heavy metal record collection, Rainbow records, Iron Maiden records, Deep Purple records, Black Sabbath records, Ronnie James Dio, rare vinyl, promotional records, test pressings, bootlegs, international pressings",
+			"about": [
+				{
+					"@type": "MusicGroup",
+					"name": "Rainbow",
+					"genre": ["Hard Rock", "Heavy Metal"],
+					"foundingDate": "1975"
+				},
+				{
+					"@type": "MusicGroup",
+					"name": "Iron Maiden",
+					"genre": "Heavy Metal",
+					"foundingDate": "1975"
+				},
+				{
+					"@type": "MusicGroup",
+					"name": "Deep Purple",
+					"genre": ["Hard Rock", "Heavy Metal"],
+					"foundingDate": "1968"
+				},
+				{
+					"@type": "MusicGroup",
+					"name": "Black Sabbath",
+					"genre": "Heavy Metal",
+					"foundingDate": "1968"
+				}
+			],
+			"mainEntity": {
+				"@id": "https://www.raulmateos.com/#record-collection"
+			}
+		},
+		{
+			"@type": "ItemList",
+			"@id": "https://www.raulmateos.com/#record-collection",
+			"name": "Raul's Record Collection",
+			"itemListOrder": "https://schema.org/ItemListUnordered",
+			"numberOfItems": 6,
+			"itemListElement": [
+				{
+					"@type": "CollectionPage",
+					"name": "Rainbow Record Collection",
+					"url": "https://www.raulmateos.com/rainbow/all.html",
+					"description": "Rainbow vinyl records, CDs, DVDs and bootlegs, with particular emphasis on the Ronnie James Dio era (1975-1978)."
+				},
+				{
+					"@type": "CollectionPage",
+					"name": "Iron Maiden Record Collection",
+					"url": "https://www.raulmateos.com/iron_maiden/all.html",
+					"description": "Iron Maiden vinyl singles, LPs, CDs, cassettes, rare pressings, promotional releases and bootlegs."
+				},
+				{
+					"@type": "CollectionPage",
+					"name": "Deep Purple Record Collection",
+					"url": "https://www.raulmateos.com/deep_purple.html",
+					"description": "Deep Purple records, including rare editions and international pressings."
+				},
+				{
+					"@type": "CollectionPage",
+					"name": "Black Sabbath Record Collection",
+					"url": "https://www.raulmateos.com/black_sabbath.html",
+					"description": "Black Sabbath records, with particular emphasis on the Ronnie James Dio era."
+				},
+				{
+					"@type": "CollectionPage",
+					"@id": "https://www.raulmateos.com/vinyl.html#collection",
+					"name": "Hard Rock & Heavy Metal Vinyl Record Collection",
+					"url": "https://www.raulmateos.com/vinyl.html",
+					"description": "Vinyl singles, EPs, LPs, rare international pressings, promotional releases and live bootlegs."
+				},
+				{
+					"@type": "CollectionPage",
+					"@id": "https://www.raulmateos.com/CD.html#collection",
+					"name": "Hard Rock & Heavy Metal CD Collection",
+					"url": "https://www.raulmateos.com/CD.html",
+					"description": "CD albums, singles, EPs, Japanese editions, promotional releases, box sets and live bootlegs."
+				}
+			]
+		}
+	]
 }
 </script>
 </head>
@@ -48,19 +157,19 @@
 		<li><a href="/rainbow/CD.html">CD &amp; DVD (Dio)</a></li>
 		<li><a href="/rainbow/bootlegs.html">Bootlegs (Dio)</a></li>
 		<li><a href="/rainbow/others.html">Without Dio</a></li>
-		<li><a href="/rainbow/wanted/index.html">Wanted list</a></li>
+		<li><a href="/rainbow/wanted/index.html">Wanted List</a></li>
 		<li><a href="/rainbow/all.html">All</a></li>
 	</ul>
 	<ul id="iron_maiden-nav">
 		<li><a href="/iron_maiden/singles.html">Vinyl - Singles</a></li>
-		<li><a href="/iron_maiden/LP.html">Vinyl - LP</a></li>
+		<li><a href="/iron_maiden/LP.html">Vinyl - LPs</a></li>
 		<li><a href="/iron_maiden/CD_singles.html">CD - Singles</a></li>
 		<li><a href="/iron_maiden/CD.html">CDs</a></li>
 		<li><a href="/iron_maiden/cassette.html">Cassettes</a></li>
 		<li><a href="/iron_maiden/bootlegs.html">Bootlegs</a></li>
 		<li><a href="/iron_maiden/video.html">Videos</a></li>
 		<li><a href="/iron_maiden/tourbooks.html">Tourbooks</a></li>
-		<li><a href="/iron_maiden/wanted/index.html">Wanted list</a></li>
+		<li><a href="/iron_maiden/wanted/index.html">Wanted List</a></li>
 		<li><a href="/iron_maiden/all.html">All</a></li>
 	</ul>
 </nav>
@@ -74,7 +183,7 @@
 </div>
 <div id="fil">
 	<i class="icon-search"></i>
-	<input id="filter" name="filter" value="" maxlength="31" size="31" type="text">
+	<input id="filter" name="filter" value="" maxlength="31" size="31" type="text" aria-label="Search collection">
 	<button id="clr" aria-label="Clear search"></button>
 </div>
 <div id="msg2"></div>
